@@ -50,7 +50,6 @@ Open-source projects that shaped how we work. Check each project's own license b
 **Running many agents**
 
 - [Orca](https://github.com/stablyai/orca): run a fleet of agents on your own subscriptions, across worktrees, terminals and remote machines.
-- [Agent Orchestrator](https://github.com/OrchestratorInc/agent-orchestrator): plan, run and supervise fleets of agents from task to merged pull request.
 - [NTM](https://github.com/Dicklesworthstone/ntm): spawn and coordinate agents in tmux.
 
 **Jeffrey Emanuel's flywheel tools**

@@ -1,0 +1,4 @@
+interface:
+  display_name: "Usability hillclimb"
+  short_description: "Compare visual design and task outcomes across UX alternatives"
+  default_prompt: "Use $usability-hillclimb to compare the current experience with isolated alternatives and show which changes help people complete their tasks."

@@ -1,22 +1,31 @@
-# One-person factory: starter skills
+# Factory of one: skills and guide
 
-Five skills for building software with AI coding agents, from the TalTech guest lecture "One-person factory" (15 December 2026).
+Material from the TalTech guest lecture "Factory of one" (15 December 2026): how one person builds software with many AI coding agents.
 
-A skill is a folder with a `SKILL.md` file: instructions an agent loads when the task matches its description. Use these as a starting point, then make them yours.
+**Start here: [GUIDE.md](GUIDE.md).** It shows how to plan and review with AI agents in eight steps, with prompts you can copy. The same guide as a page with copy buttons: [tonedeath.github.io/one-person-factory](https://tonedeath.github.io/one-person-factory/).
 
-## The flow
+## The skills
 
-| Step | Skill | What it gives you |
-|---|---|---|
-| 1 | [`kickoff`](skills/kickoff/SKILL.md) | A one-page brief: users, purpose, done, constraints, KPIs. Not the stack. |
-| 2 | [`plan-with-three-labs`](skills/plan-with-three-labs/SKILL.md) | Blind plans from several AI labs, blended, reviewed in fresh chats, split into tasks. |
-| 3 | [`hidden-exam`](skills/hidden-exam/SKILL.md) | A score the agents can't game, written before the work starts. |
-| 4 | [`cross-lab-review`](skills/cross-lab-review/SKILL.md) | Review by a model from a different lab than the author, with evidence. |
-| 5 | [`deposit`](skills/deposit/SKILL.md) | Every bug, failure and repeated prompt becomes a test, a ledger entry, a skill or a check. |
+A skill is a folder with a `SKILL.md` file: instructions an agent loads when the task matches its description. These are the versions we run, not simplified copies. They name our tools and models. Change those to yours.
+
+| Skill | What it does | Author | Licence |
+|---|---|---|---|
+| [`second-opinion`](skills/second-opinion/SKILL.md) | Asks the models of the other labs for an independent view, then shows where they agree and disagree | Aleksander Väär | MIT |
+| [`usability-hillclimb`](skills/usability-hillclimb/SKILL.md) | Compares versions of a user flow with blind browser trials and a visual review | Aleksander Väär. Scoring method from Theo's council, linked in the skill | MIT |
+| [`lfd-design`](skills/lfd-design/SKILL.md) | Designs a score that an agent cannot game, for long optimization runs. Includes a "cheat museum" | Elvis Sun. See its [NOTICE](skills/lfd-design/NOTICE.md) | MIT |
+| [`planning-workflow`](skills-jeffrey-emanuel/planning-workflow/SKILL.md) | The planning method: plan, review in rounds, blend plans from several models | Jeffrey Emanuel | MIT with rider |
+| [`beads-workflow`](skills-jeffrey-emanuel/beads-workflow/SKILL.md) | Turns a plan into small tasks with dependencies | Jeffrey Emanuel | MIT with rider |
+| [`agent-swarm-workflow`](skills-jeffrey-emanuel/agent-swarm-workflow/SKILL.md) | Runs many agents on the tasks at the same time | Jeffrey Emanuel | MIT with rider |
+| [`agent-fungibility`](skills-jeffrey-emanuel/agent-fungibility/SKILL.md) | Why agents that can swap places work better than agents with fixed roles | Jeffrey Emanuel | MIT with rider |
+
+## Licences
+
+- [`skills/`](skills/), `GUIDE.md` and `docs/`: MIT. See [LICENSE](LICENSE). `skills/lfd-design` is Elvis Sun's MIT work; its own [LICENSE](skills/lfd-design/LICENSE) and [NOTICE](skills/lfd-design/NOTICE.md) are in the folder.
+- [`skills-jeffrey-emanuel/`](skills-jeffrey-emanuel/): Jeffrey Emanuel's licence, the MIT License with OpenAI/Anthropic Rider. The files are unmodified copies from his public repository. Read [LICENSE](skills-jeffrey-emanuel/LICENSE) and [NOTICE](skills-jeffrey-emanuel/NOTICE.md) in that folder before you reuse them. The same licence covers the three prompts of his that `GUIDE.md` quotes.
 
 ## Install
 
-- **Claude Code:** copy the folders in `skills/` to `~/.claude/skills/` (all projects) or to `.claude/skills/` inside one project.
+- **Claude Code:** copy a skill folder to `~/.claude/skills/` (all projects) or to `.claude/skills/` inside one project.
 - **Other agents (Codex, Gemini CLI and others):** tell the agent to read the matching `SKILL.md` before the task, or reference it from your `AGENTS.md` or `GEMINI.md`.
 
 ## Get a frontier model
@@ -25,15 +34,14 @@ Google gives students a year of Google AI Plus for free: [gemini.google/students
 
 ## Go further
 
-These skills follow ideas from Jeffrey Emanuel's Agent Flywheel. They are written in our own words and are not copies of his work.
-
-- The method: [agent-flywheel.com](https://agent-flywheel.com)
+- Jeffrey Emanuel's method: [agent-flywheel.com](https://agent-flywheel.com)
 - His full library of paid skills: [jeffreys-skills.md](https://jeffreys-skills.md)
 - His open-source tools: [github.com/Dicklesworthstone](https://github.com/Dicklesworthstone)
+- Elvis Sun's loss-function development: [github.com/elvisun/loss-function-development](https://github.com/elvisun/loss-function-development)
 
 ## Projects we use
 
-Open-source projects that shaped how we work. Check each project's own license before you reuse it.
+Open-source projects that shaped how we work. Check each project's own licence before you reuse it.
 
 **Coding agents**
 
@@ -61,11 +69,3 @@ Open-source projects that shaped how we work. Check each project's own license b
 - [Ultimate bug scanner](https://github.com/Dicklesworthstone/ultimate_bug_scanner) (`ubs`): static analysis with over 1,000 bug patterns.
 - [Coding agent session search](https://github.com/Dicklesworthstone/coding_agent_session_search) (`cass`): search the history of your past agent sessions.
 - [Agentic coding flywheel setup](https://github.com/Dicklesworthstone/agentic_coding_flywheel_setup): turns a fresh Ubuntu server into a multi-agent development machine.
-
-## Status
-
-Version 0. Written from one person's working factory, not yet tested with evaluations. When an agent gets something wrong, add a line to the skill's "Gotchas" section. That is how a skill gets better.
-
-## License
-
-MIT. See [LICENSE](LICENSE).
